@@ -61,7 +61,7 @@
     "commander": "^14.0.3",
     "esbuild": "^0.28.2",
     "eslint": "^8.57.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-jsdoc": "^50.6.11",
     "eslint-plugin-prettier": "^5.5.7",
